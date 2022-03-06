@@ -2,6 +2,8 @@
 
 The code does not have to be self-standing: it can depend on code run previously in the chapter.
 
+The code in each chapter is self standing: no chapter should depend on running code in previous chapters.
+
 # Text
 
 - Use one line per sentence during development for ease of tracking changes.
